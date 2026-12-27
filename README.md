@@ -4,6 +4,18 @@ A mod for the ZX Spectrum Next of Computer Scrabble De Luxe, the game that Leisu
 
 It is the same game, with the same rules, words, screens and computer players. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
+<img src="docs/screenshots/board.png" width="256" height="192" alt="A game between two computers"> <img src="docs/screenshots/title.png" width="256" height="192" alt="The title, in large tiles"> <img src="docs/screenshots/search.png" width="256" height="192" alt="A computer looks for a word">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Scrabble Enhancer](https://spun.nextbestnetwork.com/catalogue/o4jxxx). On a Next with SPUN:
+
+```
+.spun get o4jxxx
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/o4jxxx/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/scrabble](https://www.stalepixels.com/dev/spooge/scrabble/).
+
 ## What you need
 
 - A ZX Spectrum Next.

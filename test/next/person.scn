@@ -1,0 +1,42 @@
+# A person: help, premiums, values, tiles, a blank position, a bad word, a hint,
+# juggling, changing tiles, a pass, save, then the end and a resumed game.
+put $SCR_GAME/build/debug/Scrabble.nex /scr/Scrabble.nex
+put $SCR_GAME/build/test/S.DSK /scr/S.DSK
+autostart .cd "/scr"
+autostart MOVE "S.DSK" TO "Scrabble De-Luxe.dsk"
+autostart .nexload Scrabble.nex
+no-network
+keytiming 0.1 0.2 0.3
+mame -nothrottle
+seconds 122
+key 38 n
+key 40 dee{ENTER}
+key 43 0
+key 45 cee{ENTER}
+key 48 2
+key 50 {ENTER}
+key 52 {ENTER}
+key 54 {ENTER}
+key 56 0
+key 58 n
+key 63 0
+key 66 {ENTER}
+key 68 3
+key 70 {ENTER}
+key 72 4
+key 74 {ENTER}
+key 76 5
+key 78 {ENTER}
+key 80 7
+key 82 8
+key 88 1
+key 90 y
+key 92 test{ENTER}
+key 96 n
+key 99 2
+key 101 y
+key 112 1
+key 114 n
+key 116 y
+key 118 n
+snap 47 62 65 67 69 73 77 79 81 85 89 91 94 95 97 98 100 104 108 113 115 117 119 121

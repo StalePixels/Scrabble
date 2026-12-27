@@ -1,0 +1,43 @@
+# A blank, a word that the computer does not know, saving, and resuming. The probe
+# test/next/rig.lua needs SCR_RIG="60 CAS_XQV,84 SQZJKVW".
+put $SCR_GAME/build/debug/Scrabble.nex /scr/Scrabble.nex
+put $SCR_GAME/build/test/S.DSK /scr/S.DSK
+autostart .cd "/scr"
+autostart MOVE "S.DSK" TO "Scrabble De-Luxe.dsk"
+autostart .nexload Scrabble.nex
+no-network
+keytiming 0.1 0.2 0.3
+mame -nothrottle
+seconds 170
+key 38 n
+key 40 dee{ENTER}
+key 43 {ENTER}
+key 45 cee{ENTER}
+key 48 {ENTER}
+key 50 {ENTER}
+key 52 y
+key 54 y
+key 56 0
+key 58 n
+key 62 7
+key 65 ca t{ENTER}
+key 69 {RIGHT}{RIGHT}{RIGHT}{RIGHT}{RIGHT}{RIGHT}{DOWN}{DOWN}{DOWN}{DOWN}{DOWN}{DOWN}{DOWN}
+key 76 a
+key 80 n
+key 86 7
+key 89 catq{ENTER}
+key 93 {RIGHT}{RIGHT}{RIGHT}{RIGHT}{RIGHT}{RIGHT}{DOWN}{DOWN}{DOWN}{DOWN}{DOWN}{DOWN}{DOWN}
+key 100 a
+key 104 n
+key 107 n
+key 114 1
+key 116 y
+key 118 test{ENTER}
+key 122 y
+key 126 y
+key 130 n
+key 133 y
+key 135 test{ENTER}
+key 145 2
+key 147 y
+snap 64 67.5 78 82 88 92 102 106 110 117 121 124 128 131 134 140 144 150 160 168

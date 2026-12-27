@@ -1,0 +1,3 @@
+../game/rules.c
+../game/search.c
+../game/turn.c

@@ -1,0 +1,22 @@
+# Two computers, from the title into the game. The harness takes no name with a
+# space, so build/test/S.DSK is a copy of the original that gets its name here.
+put $SCR_GAME/build/debug/Scrabble.nex /scr/Scrabble.nex
+put $SCR_GAME/build/test/S.DSK /scr/S.DSK
+autostart .cd "/scr"
+autostart MOVE "S.DSK" TO "Scrabble De-Luxe.dsk"
+autostart .nexload Scrabble.nex
+no-network
+keytiming 0.1 0.2 0.3
+mame -nothrottle
+seconds 75
+key 40 n
+key 42 a{ENTER}
+key 44 3
+key 46 b{ENTER}
+key 48 5
+key 50 {ENTER}
+key 52 y
+key 54 y
+key 56 1
+key 58 n
+snap 14 18 21 28 38 40 43 45 48 51 55 57 60 62 65 74

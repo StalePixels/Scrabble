@@ -1,0 +1,584 @@
+{
+ "regions": [
+  {
+   "name": "state",
+   "page": 48,
+   "first": "0xADA0",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 34384,
+     "length": 432
+    },
+    {
+     "file": 1,
+     "offset": 35328,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 36352,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 37376,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 38400,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 34816,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 35840,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 42752,
+     "length": 228
+    }
+   ]
+  },
+  {
+   "name": "glyphs",
+   "page": 49,
+   "first": "0xC000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 39296,
+     "length": 384
+    },
+    {
+     "file": 1,
+     "offset": 40192,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 41216,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 42240,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 43264,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 39680,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 40704,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 41728,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 44032,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 45056,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 46080,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 47104,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 48128,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 44544,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 45568,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 46592,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 47616,
+     "length": 128
+    }
+   ]
+  },
+  {
+   "name": "words",
+   "page": 50,
+   "first": "0x0000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 54912,
+     "length": 384
+    },
+    {
+     "file": 1,
+     "offset": 61696,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 62720,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 59136,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 60160,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 61184,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 62208,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 58624,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 59648,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 60672,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 67584,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 64000,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 65024,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 66048,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 67072,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 63488,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 64512,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 65536,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 66560,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 68864,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 69888,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 70912,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 71936,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 68352,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 69376,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 70400,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 71424,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 72448,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 74752,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 75776,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 76800,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 73216,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 74240,
+     "length": 128
+    },
+    {
+     "file": 1,
+     "offset": 76416,
+     "length": 384
+    },
+    {
+     "file": 1,
+     "offset": 77312,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 73728,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 80640,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 81664,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 78080,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 79104,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 80128,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 81152,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 82176,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 78592,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 79616,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 86528,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 82944,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 83968,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 84992,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 86016,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 87040,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 83456,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 84480,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 85504,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 87808,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 88832,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 89856,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 90880,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 91904,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 88320,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 89344,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 90368,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 91392,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 93696,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 94720,
+     "length": 512
+    },
+    {
+     "file": 1,
+     "offset": 95744,
+     "length": 128
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "state",
+   "region": "state",
+   "page": 48,
+   "pages": 0,
+   "pictures": []
+  },
+  {
+   "name": "words",
+   "region": "words",
+   "page": 50,
+   "pages": 0,
+   "pictures": []
+  },
+  {
+   "name": "glyphs",
+   "region": "glyphs",
+   "page": 54,
+   "pages": 5,
+   "pictures": [
+    "board",
+    "title",
+    "text"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "name": "common",
+   "first": 0,
+   "count": 256
+  }
+ ],
+ "pictures": [
+  {
+   "id": "board/1",
+   "region": "glyphs",
+   "address": "0xC0E0",
+   "kind": "font",
+   "width_bytes": 2,
+   "height": 10,
+   "count": 51,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "board/2",
+   "region": "glyphs",
+   "address": "0xC4DC",
+   "kind": "font",
+   "width_bytes": 2,
+   "height": 10,
+   "count": 51,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "title/1",
+   "region": "glyphs",
+   "address": "0xD5E8",
+   "kind": "font",
+   "width_bytes": 3,
+   "height": 20,
+   "count": 17,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "title/2",
+   "region": "glyphs",
+   "address": "0xD9E4",
+   "kind": "font",
+   "width_bytes": 3,
+   "height": 20,
+   "count": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "text/1",
+   "region": "glyphs",
+   "address": "0xD342",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 74,
+   "sets": [
+    "common"
+   ]
+  }
+ ],
+ "data": [
+  {
+   "id": "texts",
+   "region": "glyphs",
+   "address": "0xC8D8",
+   "length": 3336
+  }
+ ]
+}

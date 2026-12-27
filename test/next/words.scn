@@ -1,0 +1,32 @@
+# A person against a person, with the clock: words with and without errors. The
+# probe test/next/rig.lua needs SCR_RIG="66 CATS_XQ".
+put $SCR_GAME/build/debug/Scrabble.nex /scr/Scrabble.nex
+put $SCR_GAME/build/test/S.DSK /scr/S.DSK
+autostart .cd "/scr"
+autostart MOVE "S.DSK" TO "Scrabble De-Luxe.dsk"
+autostart .nexload Scrabble.nex
+no-network
+keytiming 0.1 0.2 0.3
+mame -nothrottle
+seconds 135
+key 38 n
+key 40 dee{ENTER}
+key 43 {ENTER}
+key 45 cee{ENTER}
+key 48 {ENTER}
+key 50 {ENTER}
+key 52 y
+key 54 y
+key 56 0
+key 58 y
+key 60 0030
+key 68 7
+key 71 cat{ENTER}
+key 74 x
+key 77 cat{ENTER}
+key 80 a
+key 85 cat{ENTER}
+key 88 {RIGHT}{RIGHT}{RIGHT}{RIGHT}{RIGHT}{RIGHT}{DOWN}{DOWN}{DOWN}{DOWN}{DOWN}{DOWN}{DOWN}
+key 95 a
+key 100 n
+snap 57 59 62 66 69 73 75 79 82 84 87 94 97 99 101 104 110 118 126 134

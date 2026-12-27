@@ -1,0 +1,28 @@
+# The end of a game: the last tiles, the scores, the winner. The probe
+# test/next/rig.lua needs SCR_RIG="60 CAT----".
+put $SCR_GAME/build/debug/Scrabble.nex /scr/Scrabble.nex
+put $SCR_GAME/build/test/S.DSK /scr/S.DSK
+autostart .cd "/scr"
+autostart MOVE "S.DSK" TO "Scrabble De-Luxe.dsk"
+autostart .nexload Scrabble.nex
+no-network
+keytiming 0.1 0.2 0.3
+mame -nothrottle
+seconds 125
+key 38 n
+key 40 dee{ENTER}
+key 43 {ENTER}
+key 45 cee{ENTER}
+key 48 {ENTER}
+key 50 {ENTER}
+key 52 y
+key 54 y
+key 56 0
+key 58 n
+key 65 cat{ENTER}
+key 69 {RIGHT}{RIGHT}{RIGHT}{RIGHT}{RIGHT}{RIGHT}{DOWN}{DOWN}{DOWN}{DOWN}{DOWN}{DOWN}{DOWN}
+key 76 a
+key 80 n
+key 114 y
+key 118 y
+snap 68 79 83 90 98 104 110 113 116 122

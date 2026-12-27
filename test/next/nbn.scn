@@ -1,0 +1,7 @@
+# The first start with no original on the card: the program gets it from the NBN
+# server, checks it, and shows the loading screen. Real speed and a network.
+put $SCR_GAME/build/debug/Scrabble.nex /scr/Scrabble.nex
+autostart .cd "/scr"
+autostart .nexload Scrabble.nex
+seconds 55
+snap 10 14 20 30 40 48 54

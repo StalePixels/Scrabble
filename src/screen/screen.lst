@@ -1,0 +1,12 @@
+win.c
+flow.c
+colours.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_8bpp_pattern_upload.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_transparency_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_attr4_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_hide_all.c
+../../lib/gitinit2gameshit/src/palette/sp_pal_9bit_set.c
+../../lib/gitinit2gameshit/src/palette/sp_pal_8bit_fill.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_hide.c
+../../lib/gitinit2gameshit/src/palette/sp_rgb333_to_9bit.c
